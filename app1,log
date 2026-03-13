@@ -1,0 +1,12 @@
+2024-09-13 20:58:06-root- DEBUG-addition of 10+20=30
+2024-09-13 20:58:06-root- DEBUG-subtraction of 20-10=10
+2024-09-13 20:58:06-root- DEBUG-multiplication of 10*10=100
+2024-09-13 20:58:06-root- DEBUG-division of 50/25=2.0
+2024-09-13 20:59:04-root- DEBUG-addition of 10+20=30
+2024-09-13 20:59:04-root- DEBUG-subtraction of 20-10=10
+2024-09-13 20:59:04-root- DEBUG-multiplication of 10*10=100
+2024-09-13 20:59:04-root- ERROR-cant divide by zero
+2024-09-13 20:59:10-root- DEBUG-addition of 10+20=30
+2024-09-13 20:59:10-root- DEBUG-subtraction of 20-10=10
+2024-09-13 20:59:10-root- DEBUG-multiplication of 10*10=100
+2024-09-13 20:59:10-root- DEBUG-division of 50/25=2.0

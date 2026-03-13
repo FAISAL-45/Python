@@ -1,0 +1,10 @@
+2024-09-12 22:06:22 - root - DEBUG - This is a debug message
+2024-09-12 22:06:22 - root - INFO - This is an info message
+2024-09-12 22:06:22 - root - WARNING - This is a warning message
+2024-09-12 22:06:22 - root - ERROR - This is an error message
+2024-09-12 22:06:22 - root - CRITICAL - This is a critical message
+2024-09-12 22:06:38 - root - DEBUG - This is a debug message
+2024-09-12 22:06:38 - root - INFO - This is an info message
+2024-09-12 22:06:38 - root - WARNING - This is a warning message
+2024-09-12 22:06:38 - root - ERROR - This is an error message
+2024-09-12 22:06:38 - root - CRITICAL - This is a critical message

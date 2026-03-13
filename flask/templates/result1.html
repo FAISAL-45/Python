@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<h1> final results</h1>
+
+<body>
+    <table border="2">
+        {% for key,value in result.items()%}
+        <tr>
+            {# this is comments section#}
+            <th>{{key}}</th>
+        <tr>{{value}}</tr>
+        </tr>
+        {%endfor%}
+    </table>
+</body>
+
+</html>
